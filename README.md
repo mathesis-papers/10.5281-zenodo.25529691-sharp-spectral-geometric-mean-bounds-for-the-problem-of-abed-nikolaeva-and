@@ -5,13 +5,15 @@
 A quadratic identity proves the conjecture of Abed, Nikolaeva and Novikov (arXiv:2610.34388v1, §11.1, p. 57, Conjecture 11.1, item 6) that the qubit violation envelope for the spectral geometric mean is V₂ = G − 1, where G = (k+1)/(2√k) and k is the density condition number. We also answer their question on growth with dimension. For every n ≥ 3 the sharp quotient 1 + Vₙ equals 3k + 2 − 2√(2k(k+1)). It exceeds G whenever k > 1. At fixed nonscalar density in these dimensions the bound is sharp exactly when the least eigenvalue is repeated. For qubits we determine when operands of equal prescribed contrast can violate the inequality.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25529693](https://doi.org/10.5281/zenodo.25529693)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25529691](https://doi.org/10.5281/zenodo.25529691)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ann-item-six](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ann-item-six?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ann-item-six?version=1
+Haobo Ma, Wenlin Zhang (2026). Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov. Mathesis, version 1. https://doi.org/10.5281/zenodo.25529693
 
 ## Statement progress
 
