@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 97434,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "960a63e02420b329983a07622b10a43dd1034d6c8b38e71deea72902c2c36715",
+      "sha256": "960a63e02420b329983a07622b10a43dd1034d6c8b38e71deea72902c2c36715"
+    },
+    "source": {
+      "bytes": 13239,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "2350a38b5ef00c4310947b2701d37031b16824d2348991742eeed9536e161548",
+      "sha256": "2350a38b5ef00c4310947b2701d37031b16824d2348991742eeed9536e161548"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "A quadratic identity proves the conjecture of Abed, Nikolaeva and Novikov (arXiv:2610.34388v1, §11.1, p. 57, Conjecture 11.1, item 6) that the qubit violation envelope for the spectral geometric mean is V₂ = G − 1, where G = (k+1)/(2√k) and k is the density condition number. We also answer their question on growth with dimension. For every n ≥ 3 the sharp quotient 1 + Vₙ equals 3k + 2 − 2√(2k(k+1)). It exceeds G whenever k > 1. At fixed nonscalar density in these dimensions the bound is sharp exactly when the least eigenvalue is repeated. For qubits we determine when operands of equal prescribed contrast can violate the inequality.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "02853c0a382e45e85e63d494e6b9d6766291c528",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 97434,
+      "sha256": "960a63e02420b329983a07622b10a43dd1034d6c8b38e71deea72902c2c36715",
+      "url": "/api/v1/collected-papers/ann-item-six/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-22T14:30:42.297401825Z",
+    "record": "ann-item-six",
+    "repository_name": "10.5281-zenodo.25529691-sharp-spectral-geometric-mean-bounds-for-the-problem-of-abed-nikolaeva-and",
+    "source": {
+      "bytes": 13239,
+      "sha256": "2350a38b5ef00c4310947b2701d37031b16824d2348991742eeed9536e161548",
+      "url": "/api/v1/collected-papers/ann-item-six/files/source?version=1"
+    },
+    "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-22T14:30:42.297401825Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "ann-item-six"
+  }
+}

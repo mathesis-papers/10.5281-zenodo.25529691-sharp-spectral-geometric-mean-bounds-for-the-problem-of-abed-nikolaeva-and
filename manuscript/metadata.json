@@ -1,0 +1,23 @@
+{
+  "id": "ann-item-six",
+  "revision": 1,
+  "problem_ids": [
+    "ann-item-six"
+  ],
+  "topic": "Sharp trace quotients and equal-contrast thresholds for the spectral geometric mean",
+  "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+  "creators": [
+    {
+      "name": "Ma, Haobo",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Zhang, Wenlin",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "A quadratic identity proves the conjecture of Abed, Nikolaeva and Novikov (arXiv:2610.34388v1, §11.1, p. 57, Conjecture 11.1, item 6) that the qubit violation envelope for the spectral geometric mean is V₂ = G − 1, where G = (k+1)/(2√k) and k is the density condition number. We also answer their question on growth with dimension. For every n ≥ 3 the sharp quotient 1 + Vₙ equals 3k + 2 − 2√(2k(k+1)). It exceeds G whenever k > 1. At fixed nonscalar density in these dimensions the bound is sharp exactly when the least eigenvalue is repeated. For qubits we determine when operands of equal prescribed contrast can violate the inequality.",
+  "summary": "The sharp quotient increases once from dimension two to three at positive contrast and stays constant thereafter. At qubit density contrast δ, equal operand contrasts r allow violation exactly when r > 2√(1−δ²).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+}

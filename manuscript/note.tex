@@ -1,0 +1,479 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov},pdfauthor={Haobo Ma, Wenlin Zhang},pdfsubject={Matrix trace inequalities, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\diag}{diag}
+\title{Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A quadratic identity proves the conjecture of Abed, Nikolaeva and Novikov
+(arXiv:\allowbreak 2610.34388v1, \S11.1, p.~57, Conjecture 11.1, item~6)
+that the qubit violation envelope for the spectral geometric mean is
+$V_2=G-1$, where $G=(k+1)/(2\sqrt k)$ and $k$ is the density condition number.
+We also answer their question on growth with dimension.
+For every $n\ge3$ the sharp quotient $1+V_n$ equals
+$3k+2-2\sqrt{2k(k+1)}$. It exceeds $G$ whenever $k>1$.
+At fixed nonscalar density in these dimensions the bound is sharp
+exactly when the least eigenvalue is repeated. For qubits we determine when operands
+of equal prescribed contrast can violate the inequality.
+\end{abstract}
+
+\section{The dimension change}
+How large can the weighted trace of a spectral geometric mean be relative
+to the geometric mean of the weighted traces?
+Abed, Nikolaeva and Novikov \cite[\S5.11, Proposition 5.43, pp.~31--32]{ANN}
+proved bounds $G$ and $k$ for the optimal quotient. Their numerical
+examples in \S10.2 exceed the lower bound in dimensions three and four.
+We show that the optimum at fixed positive contrast increases once,
+from dimension two to three, and is constant thereafter.
+
+The conjectured formula is ``$V_2=G-1$ for item 6''
+\cite[\S11.1, p.~57, Conjecture 11.1]{ANN}. The authors also ask
+``What is the envelope of item 6 for $n\ge3$, where the search exceeds
+$G-1$, and does it grow with $n$?''
+
+Write $\mathbb P_n$ for the positive-definite Hermitian matrices in $M_n(\mathbb C)$.
+For positive-definite matrices, square roots are the positive square roots,
+and the geometric and spectral geometric means are
+\[
+ A\# B=A^{1/2}(A^{-1/2}BA^{-1/2})^{1/2}A^{1/2},\qquad
+ A\natural B=(A^{-1}\#B)^{1/2}A(A^{-1}\#B)^{1/2}.
+\]
+We use the spectral geometric mean of Fiedler and Pt\'ak \cite{FP} in the convention of \cite[Section 2, (2.1)]{BDLM}.
+The qualitative trace characterization is given there in Theorem 3.2.
+
+
+For $\rho\in\mathbb P_n$, put $\varphi_\rho(T)=\Tr(\rho T)$ and let
+$0<m\leq M$ be the extreme eigenvalues of $\rho$. Its Michelson contrast
+and the associated constant are
+\begin{equation}\label{eq:contrast}
+ \delta=\frac{M-m}{M+m},\qquad
+ G=\frac{M+m}{2\sqrt{Mm}}=\frac1{\sqrt{1-\delta^2}}.
+\end{equation}
+Write $\operatorname{OMC}(\rho)=\delta$. Set $k=M/m=(1+\delta)/(1-\delta)$.
+Trace-one normalization is optional. Multiplication of $\rho$ by a
+positive scalar leaves all the following quotients unchanged. Define
+\begin{equation}\label{eq:quotient}
+ Q_\rho(A,B)=\frac{\varphi_\rho(A\natural B)}
+ {\sqrt{\varphi_\rho(A)\varphi_\rho(B)}},\quad
+ c_6(\rho)=\sup_{A,B\in\mathbb P_n}Q_\rho(A,B),\quad V(\rho)=c_6(\rho)-1.
+\end{equation}
+The denominator is positive since $\Tr(\rho T)=\Tr(\rho^{1/2}T\rho^{1/2})>0$
+for $T>0$. In the notation of \cite[Section 3.4 and Table 3]{ANN},
+$V_n(\delta)=\sup_{\rho>0,\,\operatorname{OMC}(\rho)=\delta}V(\rho)$.
+
+\begin{theorem}\label{thm:sharp}
+Let $n\ge2$, $0\le\delta<1$, $k=(1+\delta)/(1-\delta)$ and
+$G=(k+1)/(2\sqrt{k})$. For each positive-definite complex $n\times n$
+matrix $\rho$ of condition number $k$, let $c_6(\rho)$ be the supremum of
+$\Tr(\rho(A\natural B))/\sqrt{\Tr(\rho A)\Tr(\rho B)}$ over positive-definite
+$A,B$, with $\natural$ the spectral geometric mean. Then
+\[
+ 1+V_n(\delta)=\sup_{\rho}c_6(\rho)=
+ \begin{cases}
+ G, & n=2,\\
+ K=3k+2-2\sqrt{2k(k+1)}, & n\ge3 .
+ \end{cases}
+\]
+In dimension two $c_6(\rho)=G$ for each $\rho>0$.
+For $n\ge3$ we have $c_6(\rho)=K$ if and only if the least eigenvalue of $\rho$
+has multiplicity at least two. If $k>1$ then $K>G$ and no
+positive-definite pair attains the envelope in either case.
+For $k=1$ equality holds at $A=B$.
+\end{theorem}
+
+\section{The qubit conjecture}
+The qubit upper bound rests on two quadratic identities.
+\begin{lemma}\label{lem:scalar}
+Let $u,v,x,y\geq0$ and $|t|<1$. Then
+\begin{equation}\label{eq:scalar}
+ (1-t^2)(u^2x^2+v^2y^2+2tuvxy)^2
+ \leq (u^2+v^2+2tuv)(u^2x^4+v^2y^4+2tuvx^2y^2).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set
+\[
+ F=u^2x^2+v^2y^2+2tuvxy,\quad
+ H=u^2x^2+v^2y^2+tuv(x^2+y^2),\quad
+ w=uv|x^2-y^2|,\quad d=uv(x-y)^2.
+\]
+Here $F=(ux-vy)^2+2(1+t)uvxy\geq0$, and $0\leq d\leq w$
+because $(x-y)^2\leq|x^2-y^2|$ for $x,y\geq0$. Thus
+$F=H-td\leq H+|t|w$ and both sides of this last inequality are
+nonnegative. The two algebraic identities
+\begin{align}
+ &(u^2+v^2+2tuv)(u^2x^4+v^2y^4+2tuvx^2y^2)
+       =H^2+(1-t^2)w^2,\label{eq:identity-one}\\
+ &H^2+(1-t^2)w^2-(1-t^2)(H+|t|w)^2
+       =\bigl(|t|H-(1-t^2)w\bigr)^2\label{eq:identity-two}
+\end{align}
+now prove \eqref{eq:scalar}: first square $F\leq H+|t|w$, multiply
+by $1-t^2>0$, and then apply \eqref{eq:identity-two} and
+\eqref{eq:identity-one}.
+\end{proof}
+
+As in \cite[pp.~5--6, (3.3)--(3.5)]{BDLM}, for any $A,B>0$ in any dimension, let $Y=A^{-1}\#B$ and $X=Y^{1/2}>0$. Then
+\begin{equation}\label{eq:param}
+ B=X^2AX^2,\qquad A\natural B=XAX.
+\end{equation}
+Conversely every $A,X>0$ gives such a pair. Indeed, the unique positive
+solution of $YAY=B$ is
+$Y=A^{-1/2}(A^{1/2}BA^{1/2})^{1/2}A^{-1/2}=A^{-1}\#B$;
+uniqueness follows by squaring $A^{1/2}YA^{1/2}>0$.
+
+Now take $n=2$. Diagonalize $X$ unitarily as $\operatorname{diag}(x,y)$ with $x,y>0$,
+and express $\rho$ and $A$ in that basis as
+\[
+ \rho=\begin{pmatrix}a&z\\\bar z&b\end{pmatrix},\qquad
+ A=\begin{pmatrix}p&h\\\bar h&q\end{pmatrix}.
+\]
+Thus $a,b,p,q>0$, $ab>|z|^2$, and $pq>|h|^2$.
+Since $\det\rho=Mm$ and $a+b=M+m$, \eqref{eq:contrast} gives
+\begin{equation}\label{eq:entry}
+ \delta^2ab-|z|^2=
+ \frac{(a-b)^2(ab-|z|^2)}{(a+b)^2}\geq0.
+\end{equation}
+Put $u=\sqrt{ap}$, $v=\sqrt{bq}$, and
+$t=\operatorname{Re}(z\bar h)/(uv)$. Then $u,v>0$ and
+\begin{equation}\label{eq:t}
+ |t|\leq\frac{|z|\,|h|}{\sqrt{abpq}}\leq\delta<1.
+\end{equation}
+The three traces in \eqref{eq:param} are, respectively,
+\begin{align*}
+ \varphi_\rho(A)&=u^2+v^2+2tuv,\\
+ \varphi_\rho(XAX)&=u^2x^2+v^2y^2+2tuvxy=F,\\
+ \varphi_\rho(X^2AX^2)&=u^2x^4+v^2y^4+2tuvx^2y^2.
+\end{align*}
+Lemma~\ref{lem:scalar} and $1-\delta^2\leq1-t^2$ therefore imply
+\[
+ (1-\delta^2)\varphi_\rho(A\natural B)^2
+ \leq\varphi_\rho(A)\varphi_\rho(B).
+\]
+Taking positive square roots proves the upper bound of
+Theorem~\ref{thm:sharp}. If $\delta>0$, the strict inequality
+$|h|<\sqrt{pq}$ in \eqref{eq:t} gives $|t|<\delta$.
+Since $F>0$, replacing $1-t^2$ by $1-\delta^2$ is then strict.
+
+\section{Sharpness and the rank-one boundary}
+The lower bound $c_6(\rho)\geq G$ was already proved in
+\cite[Proposition 5.43]{ANN}. The following one-parameter family also
+proves it without a sequential regularization of two rank-one matrices.
+For $0\leq\delta\leq1$ and $\varepsilon>0$, define
+\begin{equation}\label{eq:family}
+ R_\delta=\begin{pmatrix}1&-\delta\\-\delta&1\end{pmatrix},\quad
+ A_\varepsilon=\begin{pmatrix}1+\varepsilon&\delta\\
+                         \delta&\delta^2+\varepsilon\end{pmatrix},\quad
+ X_\varepsilon=\begin{pmatrix}1&0\\0&\varepsilon\end{pmatrix},\quad
+ B_\varepsilon=X_\varepsilon^2A_\varepsilon X_\varepsilon^2.
+\end{equation}
+The determinant of $A_\varepsilon$ is
+$\varepsilon(1+\delta^2+\varepsilon)>0$, so $A_\varepsilon$,
+$X_\varepsilon$ and $B_\varepsilon$ are positive definite.
+For $\delta<1$, the eigenvalues $1\pm\delta$ make $R_\delta$
+positive definite with contrast $\delta$. By \eqref{eq:param},
+$A_\varepsilon\natural B_\varepsilon=X_\varepsilon A_\varepsilon X_\varepsilon$.
+Direct multiplication gives
+\begin{align}
+ f_0&=\Tr(R_\delta A_\varepsilon)=1-\delta^2+2\varepsilon,\nonumber\\
+ f_2&=\Tr(R_\delta X_\varepsilon A_\varepsilon X_\varepsilon)
+ =1+\varepsilon+(\delta^2+\varepsilon)\varepsilon^2
+                      -2\delta^2\varepsilon,\label{eq:traces}\\
+ f_4&=\Tr(R_\delta B_\varepsilon)
+ =1+\varepsilon+(\delta^2+\varepsilon)\varepsilon^4
+                      -2\delta^2\varepsilon^2.\nonumber
+\end{align}
+For $\delta<1$ all three traces are positive, and
+\[
+ Q_{R_\delta}(A_\varepsilon,B_\varepsilon)
+ =\frac{f_2}{\sqrt{f_0f_4}}
+ \longrightarrow\frac1{\sqrt{1-\delta^2}}\qquad(\varepsilon\downarrow0),
+\]
+since $(f_0,f_2,f_4)\to(1-\delta^2,1,1)$ with positive limiting
+denominator. This proves sharpness for $R_\delta$.
+
+Every $\rho\in\mathbb{P}_{2}$ of contrast $\delta$ is
+$cUR_\delta U^*$ for some unitary $U$ and $c=(M+m)/2>0$,
+because their eigenvalues agree. Unitary covariance of positive square
+roots and inverses gives
+$(UAU^*)\natural(UBU^*)=U(A\natural B)U^*$.
+Together with cyclicity of the trace and invariance under scaling $\rho$,
+this transports the same quotients to every such $\rho$.
+It completes the qubit case of Theorem~\ref{thm:sharp}, including the fixed-density statement.
+
+\begin{corollary}\label{cor:boundary}
+For every nonzero singular $\rho\ge0$ in $M_n(\mathbb C)$,
+the quotient
+\[
+ Q_\rho(A,B)=\frac{\Tr(\rho(A\natural B))}{\sqrt{\Tr(\rho A)\Tr(\rho B)}}
+\]
+for the spectral geometric mean is unbounded over positive-definite $A,B$.
+Its denominator is positive since
+$\Tr(\rho T)\geq\lambda_{\min}(T)\Tr\rho>0$ for $T>0$.
+\end{corollary}
+\begin{proof}
+The boundary also follows from the rank-one approximation in \cite[proof of Theorem 3.2, pp.~6--7]{BDLM}. At $\delta=1$, the matrix $R_1$ in \eqref{eq:family} has rank one.
+The same positive-definite family has $f_0=2\varepsilon$, $f_2\to1$,
+and $f_4\to1$. Hence $f_2/\sqrt{f_0f_4}\to+\infty$.
+Every nonzero rank-one positive matrix is a positive scalar multiple of
+a unitary conjugate of $R_1$ in dimension two. In general use this pair
+on the span of a positive and a zero eigenvector after rotation and
+rescaling of the density. Take $A=B=\varepsilon I$ on the complement,
+adding $O(\varepsilon)$ to each trace.
+\end{proof}
+
+\section{The sharp bound from dimension three onward}
+Rescale so $I\le\rho\le kI$. By \eqref{eq:param}, we may choose the
+midpoint $C=XAX>0$ and $X>0$ freely and use
+\begin{equation}\label{mid}
+ A=X^{-1}CX^{-1},\qquad B=XCX .
+\end{equation}
+For a vector $v$ let $\|v\|_\rho^2=v^*\rho v$. It suffices to show
+\begin{equation}\label{vector}
+ v^*\rho v\le K\|Xv\|_\rho\|X^{-1}v\|_\rho\qquad(\|v\|=1).
+\end{equation}
+Indeed, decompose $C=\sum_j c_j v_jv_j^*$ in an orthonormal eigenbasis.
+Sum \eqref{vector} with weights $c_j$ and apply Cauchy--Schwarz to the
+two sequences $\sqrt{c_j}\|X^{\pm1}v_j\|_\rho$.
+
+For this one vector, multiply $X$ by a positive scalar so that
+$u=Xv$ and $y=X^{-1}v$ have equal weighted squared norm $q$.
+Their product of norms is unchanged. Write $s=(u+y)/2$, $d=(u-y)/2$.
+Since $u^*y=1$, $\|d\|^2=\|s\|^2-1$. Also $v^*s\ge1$ by
+$X+X^{-1}\ge2I$. Put $a=v^*\rho v$ and $b=v^*(\rho+I)^{-1}v$.
+Averaging gives
+\begin{equation}\label{cost}
+ q=s^*\rho s+d^*\rho d\ge s^*(\rho+I)s-1
+ \ge\frac{|v^*s|^2}{b}-1\ge\frac1b-1 .
+\end{equation}
+The middle step is Cauchy--Schwarz. For $1\le r\le k$,
+\[
+ \frac{k+2-r}{2(k+1)}-\frac1{r+1}
+ =\frac{(r-1)(k-r)}{2(k+1)(r+1)}\ge0.
+\]
+By spectral decomposition $b\le(k+2-a)/(2(k+1))$. Consequently
+\begin{equation}\label{max}
+ \frac aq\le f(a)=\frac{a(k+2-a)}{k+a}
+ =K-\frac{(a-a_*)^2}{k+a},\qquad a_*=\sqrt{2k(k+1)}-k .
+\end{equation}
+For $k>1$, $1<a_*<k$ by squaring, and, with $x=\sqrt k$,
+$f(x)-G=(x-1)^3/(2x(x+1))>0$.
+Equality in the bound $a/q\le K$ would require $v^*s=1$.
+The scalar inequality $r+r^{-1}\ge2$ is strict off $1$, so this
+forces $Xv=v$ for the rescaled $X$. Then $a/q=1<K$. This proves
+strictness also after summation.
+
+\paragraph{Why a third direction suffices.}
+Let $k>1$ and choose orthonormal eigenvectors $e_1,e_2,h$ of
+$\rho$ with eigenvalues $k,1,1$. Take
+\[
+ p=\frac{a_*-1}{k-1},\qquad v=\sqrt p\,e_1+\sqrt{1-p}\,e_2,\qquad
+ s=\frac{(\rho+I)^{-1}v}{b},\qquad w=s-v ,
+\]
+where $b=v^*(\rho+I)^{-1}v$ as before. Now $a=a_*$, the bound on $b$
+is exact and $v^*s=1$. Thus $w\perp v$ and $w\ne0$ since $v$ mixes
+distinct eigenvalues. Put $e=w/\|w\|$ and $e_\pm=(e\pm h)/\sqrt2$.
+For $N>1$ let $X_N$ have eigenvalues $N,N^{-1}$ on $e_+,e_-$
+respectively and act as the identity on their orthogonal complement.
+For $v_N=v+2w/N$ we get
+\[
+ X_N^{\pm1}v_N=v+\sqrt2\|w\|(e_\pm+N^{-2}e_\mp)
+ \longrightarrow s\pm\|w\|h .
+\]
+Each limit has weighted squared norm
+$s^*\rho s+\|w\|^2=s^*(\rho+I)s-1=1/b-1$, because $h$ is
+orthogonal to the first two eigenvectors and $\rho h=h$.
+Choose $C_N=v_Nv_N^*+N^{-4}I$ in \eqref{mid}. The added term changes
+each denominator trace by at most $N^{-2}\Tr\rho$.
+The numerator tends to $a_*$, so the quotient tends to
+$a_* /(1/b-1)=f(a_*)=K$. Such densities exist for every $n\ge3$,
+for example $\diag(k,1,\ldots,1)$. For $k=1$ the upper bound is $1$
+and $A=B$ suffices.
+
+\paragraph{Why the minimum must be repeated.}
+Fix $\rho$ with $k>1$ and suppose $c_6(\rho)=K$. The summation
+argument after \eqref{vector} bounds each matrix quotient by the
+largest vector quotient in that sum. Thus there are unit vectors and
+positive invertible matrices for which $a/q\to K$ after balancing.
+By \eqref{max}, $a\to a_*$. Since $q$ is bounded, so are $s,d$
+by \eqref{cost} and $\rho\ge I$. Pass to a subsequence on which
+$v,s,d$ converge and denote their limits by the same letters.
+
+All inequalities from \eqref{cost} to \eqref{max} become equalities
+in the limit, since $1\le a\le k$ and $1/(k+1)\le b\le1/2$.
+Equality in the scalar chord bound for $b$ puts $v$ in the sum of the
+$1$- and $k$-eigenspaces, with both components nonzero since
+$1<a_*<k$. Equality in \eqref{cost} gives
+\[
+ v^*s=1,\qquad s=(\rho+I)^{-1}v/b,\qquad (\rho-I)d=0 .
+\]
+In particular $s\ne v$, so $\|d\|^2=\|s-v\|^2>0$.
+Before passing to the limit, Cauchy--Schwarz gives
+$(v^*Xv)(v^*X^{-1}v)\ge1$. These two positive numbers have
+average tending to one, so both tend to one. Their half-difference
+therefore gives $v^*d=0$ in the limit. The $1$-eigenspace contains
+both $d$ and the projection of $v$ onto it, two nonzero orthogonal
+vectors. This completes the proof of Theorem~\ref{thm:sharp}.
+
+\begin{corollary}\label{blocks}
+On a finite direct sum of complex matrix algebras with faithful positive
+functional $\varphi$, let $c_6$ be the supremum of
+$\varphi(A\natural B)/\sqrt{\varphi(A)\varphi(B)}$ over positive
+invertible operands, with $\natural$ the spectral geometric mean.
+Then $c_6$ is the maximum of the corresponding suprema for the
+restrictions of $\varphi$ to the blocks. Thus it is explicit when
+each block has size at most two or has a repeated minimum eigenvalue.
+\end{corollary}
+\begin{proof}
+This is the item~6 case of \cite[Corollary 8.2]{ANN}. Absorb positive
+trace weights into the densities. Sum the block bounds and apply
+Cauchy--Schwarz to the square roots of the two endpoint traces.
+Conversely take $A=B=\varepsilon I$ off a chosen block and let
+$\varepsilon\downarrow0$. Scalar blocks have constant one.
+\end{proof}
+
+\begin{corollary}\label{vn}
+In a finite von Neumann algebra with faithful normal tracial state $\tau$
+and positive invertible $\rho$, use $\varphi_\rho(T)=\tau(\rho T)$ and
+let $c_6(\rho)$ be the supremum of
+$\varphi_\rho(A\natural B)/\sqrt{\varphi_\rho(A)\varphi_\rho(B)}$
+over positive invertible operands for the spectral geometric mean. Then
+$c_6(\rho)\le K(k_Z)$, where $K(k)=3k+2-2\sqrt{2k(k+1)}$ and
+$k_Z=\inf_z\|z\rho\|\,\|(z\rho)^{-1}\|$ over positive invertible
+central $z$.
+\end{corollary}
+\begin{proof}
+The vector proof of \eqref{vector} works in a Hilbert space representation
+by continuous functional calculus, after scaling the spectral interval
+to $[1,k]$. Thus for every $t>0$, the arithmetic--geometric mean
+inequality on vectors gives the operator inequality
+\[
+ 2\rho\le K(k)(tX\rho X+t^{-1}X^{-1}\rho X^{-1}).
+\]
+Apply $T\mapsto\tau(CT)$ and minimize in $t$ to obtain the quotient
+bound by \eqref{mid} and traciality. As in \cite[Proposition 5.43]{ANN},
+replacing $\rho$ by $z\rho$ preserves the supremum since multiplying
+both operands by $z$ multiplies their mean by $z$. Take a sequence
+approaching the infimum and use continuity of $K$.
+\end{proof}
+
+\section{The equal-contrast threshold}
+The question following Conjecture 11.1 also concerns the experiment in
+\cite[\S10.3]{ANN}, which prescribes the same contrast for both operands.
+\begin{corollary}\label{threshold}
+Let $\rho$ be a positive-definite complex $2\times2$ matrix of
+Michelson contrast $\delta$ (larger eigenvalue minus smaller, divided by their sum).
+For $0\le r<1$, there exist positive-definite $A,B$ both of contrast $r$
+with $\Tr(\rho(A\natural B))>\sqrt{\Tr(\rho A)\Tr(\rho B)}$ for the
+spectral geometric mean if and only if $r>2\sqrt{1-\delta^2}$.
+\end{corollary}
+\begin{proof}
+Scale the operands separately to equal determinant. This preserves the
+quotient since scaling $A,B$ by $\alpha,\beta>0$ scales $X$ in
+\eqref{eq:param} by $(\beta/\alpha)^{1/4}$.
+Equal contrast then gives equal traces. Diagonalize $X$, which now
+has determinant one. If $X=I$ the quotient is one. Otherwise
+$X=\diag(e^{-d/2},e^{d/2})$ with $d>0$ after reordering.
+From $B=X^2AX^2$ and trace equality we obtain
+$A_{11}=e^{2d}A_{22}$. By common scaling, diagonal phases and
+normalization of $\rho$ we may therefore write
+\[
+ A=\begin{pmatrix}e^d&g\\g&e^{-d}\end{pmatrix},\quad
+ B=\begin{pmatrix}e^{-d}&g\\g&e^d\end{pmatrix},\quad
+ \rho=\begin{pmatrix}1+z&l\\\bar l&1-z\end{pmatrix},
+ \qquad g\ge0 .
+\]
+Put $D=\cosh d$, $L=(1-z^2)^{-1/2}$ and $t=Lg\Re l$.
+By trace and determinant, $|l|^2=\delta^2-z^2$ and
+$g^2=1-(1-r^2)D^2\le r^2$.
+The three traces of $A,XAX,B$ multiplied by $L/2$ are
+$LD+t+Lz\sinh d$, $L+t$, $LD+t-Lz\sinh d$.
+The product of the outer two minus the square of the middle one is
+\[
+ (LD+t)^2-(L^2-1)(D^2-1)-(L+t)^2=(D-1)(D+1+2Lt).
+\]
+Thus violation requires
+\[
+ 1<\frac{D+1}2<-Lt\le
+ \frac{r\sqrt{\delta^2-z^2}}{1-z^2}\le\frac{r}{2\sqrt{1-\delta^2}},
+\]
+where the last step uses $1-z^2=(1-\delta^2)+(\delta^2-z^2)$.
+Conversely, if $r>2\sqrt{1-\delta^2}$ then $\delta^2>3/4$.
+Take $z=\sqrt{2\delta^2-1}$ and $l=-\sqrt{1-\delta^2}$.
+For sufficiently small $d>0$, the displayed formula for $g^2$ gives
+$0<g<1$, so both matrices are positive definite with the required contrast.
+As $d\downarrow0$, $-Lt$ tends to $r/(2\sqrt{1-\delta^2})>1$,
+giving strict violation for small $d$. Unitary conjugation and scaling
+transport it to the specified density.
+\end{proof}
+For example, at $\delta=0.9$ the threshold is $\sqrt{0.76}$, between
+the grid values $0.8$ and $0.9$ in \cite[\S10.3]{ANN}.
+
+\section{Scope and verification}
+For item~6 the answer to the growth question in \cite[\S11.1]{ANN}
+is no for $n\ge3$. The fixed-density question in \cite[\S11.2(6), p.~59]{ANN}
+has an explicit answer for the blocks of Corollary~\ref{blocks}.
+For a simple minimum in dimension at least three we prove $c_6(\rho)<K$.
+Its exact value in that case, the general finite von Neumann algebra case, higher-dimensional
+equal-contrast thresholds and the distinct inequalities in items
+7, 25, 9 and 8 of Conjecture 11.1 are outside these results.
+
+The faithful-range qubit envelope in Theorem~\ref{thm:sharp} is the statement of
+\href{https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean}{the pinned \texttt{.lean} file},
+declaration \texttt{D5.S3.Quantum.Matrix.}\allowbreak
+\texttt{AbedNikolaevaNovikovItemSix.result}.
+Its definitions use complex positive-definite two-by-two matrices, the real
+part of $\Tr(\rho T)$, and two nested suprema. They impose no trace-one
+condition. The fixed-density equality, strictness, and rank-one boundary
+are written deductions above. The same file contains
+the private lemma \texttt{scalar\_squared} for Lemma~\ref{lem:scalar}.
+The higher-dimensional and equal-contrast results have written proofs.
+The accompanying \texttt{verify.py} checks polynomial identities and
+evaluates selected examples directly from the positive square roots.
+The finite inputs and precision are given in \texttt{checks.json} and
+\texttt{README.txt}.
+
+\begin{thebibliography}{9}
+\bibitem{ANN}
+S.~A.~Abed, I.~Nikolaeva and A.~Novikov,
+\emph{How characterisations of traces and central elements fail:
+sharp violation constants via Michelson contrast and noncentrality},
+\href{https://arxiv.org/abs/2610.34388v1}{arXiv:2610.34388v1} (2026),
+especially Sections 3.4, 5.11, 11.1 and 11.2(6).
+\bibitem{BDLM}
+A.~Bikchentaev, T.~H.~Dinh, A.~V.~Le and M.~S.~Moslehian,
+\emph{Spectral geometric mean and trace characterizations},
+\href{https://arxiv.org/abs/2605.18888v1}{arXiv:2605.18888v1} (2026),
+Section 2 and Theorem 3.2. \emph{Positivity} \textbf{30}, 46 (2026),
+\href{https://doi.org/10.1007/s11117-026-01202-x}{doi:10.1007/s11117-026-01202-x}.
+\bibitem{FP}
+M.~Fiedler and V.~Pt\'ak,
+\emph{A new positive definite geometric mean of two positive definite matrices},
+Linear Algebra Appl. \textbf{251} (1997), 1--20,
+\href{https://doi.org/10.1016/0024-3795(95)00540-4}{doi:10.1016/0024-3795(95)00540-4}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

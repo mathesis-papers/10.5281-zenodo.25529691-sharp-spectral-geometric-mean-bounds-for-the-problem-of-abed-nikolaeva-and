@@ -1,0 +1,244 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ann-item-six:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "02853c0a382e45e85e63d494e6b9d6766291c528",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+      },
+      "lineage": "collected:ann-item-six:s1",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\diag": "\\operatorname{diag}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ann-item-six",
+      "scope": "in_scope",
+      "statement": "Let $n\\ge2$, $0\\le\\delta<1$, $k=(1+\\delta)/(1-\\delta)$ and\n$G=(k+1)/(2\\sqrt{k})$. For each positive-definite complex $n\\times n$\nmatrix $\\rho$ of condition number $k$, let $c_6(\\rho)$ be the supremum of\n$\\Tr(\\rho(A\\natural B))/\\sqrt{\\Tr(\\rho A)\\Tr(\\rho B)}$ over positive-definite\n$A,B$, with $\\natural$ the spectral geometric mean. Then\n\\[\n 1+V_n(\\delta)=\\sup_{\\rho}c_6(\\rho)=\n \\begin{cases}\n G, & n=2,\\\\\n K=3k+2-2\\sqrt{2k(k+1)}, & n\\ge3 .\n \\end{cases}\n\\]\nIn dimension two $c_6(\\rho)=G$ for each $\\rho>0$.\nFor $n\\ge3$ we have $c_6(\\rho)=K$ if and only if the least eigenvalue of $\\rho$\nhas multiplicity at least two. If $k>1$ then $K>G$ and no\npositive-definite pair attains the envelope in either case.\nFor $k=1$ equality holds at $A=B$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+      "toolchain": null,
+      "version": 1,
+      "work": "ann-item-six"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ann-item-six:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "02853c0a382e45e85e63d494e6b9d6766291c528",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+      },
+      "lineage": "collected:ann-item-six:s2",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\diag": "\\operatorname{diag}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ann-item-six",
+      "scope": "in_scope",
+      "statement": "Let $u,v,x,y\\geq0$ and $|t|<1$. Then\n\\begin{equation}\n (1-t^2)(u^2x^2+v^2y^2+2tuvxy)^2\n \\leq (u^2+v^2+2tuv)(u^2x^4+v^2y^4+2tuvx^2y^2).\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+      "toolchain": null,
+      "version": 1,
+      "work": "ann-item-six"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ann-item-six:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "02853c0a382e45e85e63d494e6b9d6766291c528",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+      },
+      "lineage": "collected:ann-item-six:s3",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\diag": "\\operatorname{diag}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ann-item-six",
+      "scope": "in_scope",
+      "statement": "For every nonzero singular $\\rho\\ge0$ in $M_n(\\mathbb C)$,\nthe quotient\n\\[\n Q_\\rho(A,B)=\\frac{\\Tr(\\rho(A\\natural B))}{\\sqrt{\\Tr(\\rho A)\\Tr(\\rho B)}}\n\\]\nfor the spectral geometric mean is unbounded over positive-definite $A,B$.\nIts denominator is positive since\n$\\Tr(\\rho T)\\geq\\lambda_{\\min}(T)\\Tr\\rho>0$ for $T>0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+      "toolchain": null,
+      "version": 1,
+      "work": "ann-item-six"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:ann-item-six:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "02853c0a382e45e85e63d494e6b9d6766291c528",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+      },
+      "lineage": "collected:ann-item-six:s4",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\diag": "\\operatorname{diag}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ann-item-six",
+      "scope": "in_scope",
+      "statement": "On a finite direct sum of complex matrix algebras with faithful positive\nfunctional $\\varphi$, let $c_6$ be the supremum of\n$\\varphi(A\\natural B)/\\sqrt{\\varphi(A)\\varphi(B)}$ over positive\ninvertible operands, with $\\natural$ the spectral geometric mean.\nThen $c_6$ is the maximum of the corresponding suprema for the\nrestrictions of $\\varphi$ to the blocks. Thus it is explicit when\neach block has size at most two or has a repeated minimum eigenvalue.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+      "toolchain": null,
+      "version": 1,
+      "work": "ann-item-six"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:ann-item-six:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "02853c0a382e45e85e63d494e6b9d6766291c528",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+      },
+      "lineage": "collected:ann-item-six:s5",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\diag": "\\operatorname{diag}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ann-item-six",
+      "scope": "in_scope",
+      "statement": "In a finite von Neumann algebra with faithful normal tracial state $\\tau$\nand positive invertible $\\rho$, use $\\varphi_\\rho(T)=\\tau(\\rho T)$ and\nlet $c_6(\\rho)$ be the supremum of\n$\\varphi_\\rho(A\\natural B)/\\sqrt{\\varphi_\\rho(A)\\varphi_\\rho(B)}$\nover positive invertible operands for the spectral geometric mean. Then\n$c_6(\\rho)\\le K(k_Z)$, where $K(k)=3k+2-2\\sqrt{2k(k+1)}$ and\n$k_Z=\\inf_z\\|z\\rho\\|\\,\\|(z\\rho)^{-1}\\|$ over positive invertible\ncentral $z$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+      "toolchain": null,
+      "version": 1,
+      "work": "ann-item-six"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:ann-item-six:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "02853c0a382e45e85e63d494e6b9d6766291c528",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/02853c0a382e45e85e63d494e6b9d6766291c528/D5/S3/Quantum/Matrix/AbedNikolaevaNovikovItemSix.lean"
+      },
+      "lineage": "collected:ann-item-six:s6",
+      "macros": {
+        "\\Tr": "\\operatorname{Tr}",
+        "\\diag": "\\operatorname{diag}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ann-item-six",
+      "scope": "in_scope",
+      "statement": "Let $\\rho$ be a positive-definite complex $2\\times2$ matrix of\nMichelson contrast $\\delta$ (larger eigenvalue minus smaller, divided by their sum).\nFor $0\\le r<1$, there exist positive-definite $A,B$ both of contrast $r$\nwith $\\Tr(\\rho(A\\natural B))>\\sqrt{\\Tr(\\rho A)\\Tr(\\rho B)}$ for the\nspectral geometric mean if and only if $r>2\\sqrt{1-\\delta^2}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp spectral geometric mean bounds for the problem of Abed, Nikolaeva and Novikov",
+      "toolchain": null,
+      "version": 1,
+      "work": "ann-item-six"
+    }
+  ]
+}
